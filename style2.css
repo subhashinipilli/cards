@@ -1,0 +1,31 @@
+.card{
+    width: 300px;
+    height: 401px;
+     border: 2px groove black;
+    border-radius: 1px;
+    overflow: hidden;
+    background-color: aquamarine;    
+}
+.img{
+    width: 100%;
+    height: 200px;
+
+}
+.details{
+    padding: 3px;
+}
+.btn{
+    background-color: black;
+    color: white;
+    margin-left: 5px;
+    padding: 7px 15px;
+    border-radius: 5px;
+}
+
+.container{
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
